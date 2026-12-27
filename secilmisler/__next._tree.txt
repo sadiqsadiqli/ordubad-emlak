@@ -1,4 +1,5 @@
-:HL["/ordubad-emlak/_next/static/css/232e285edeeadf6d.css","style"]
+:HL["/ordubad-emlak/_next/static/css/8f8a29085379bd3c.css","style"]
+:HL["/ordubad-emlak/_next/static/css/c91f8422cfabc75c.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"secilmisler","h":64,"c":"$Q2"}]]
-0:{"b":"FZF11ke0TYs9NKCr3GL_s","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"RFhUb4x60Jpt5wcO4K2jw","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
