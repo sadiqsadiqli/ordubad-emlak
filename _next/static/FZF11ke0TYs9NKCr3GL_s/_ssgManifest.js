@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Felan\u002F[slug]","\u002Femlak\u002F[city]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

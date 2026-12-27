@@ -1,0 +1,28 @@
+2:"$Sreact.fragment"
+3:I[1133,[],""]
+4:I[4297,[],""]
+b:"static/chunks/568-aceb081e0d867e50.js"
+c:"static/chunks/app/emlak/%5Bcity%5D/page-b8f0e614393fb564.js"
+d:I[9568,["568","$b","9","$c"],""]
+e:I[1872,[],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[1872,[],"$12"]
+14:"MetadataBoundary"
+15:I[1872,[],"$14"]
+16:I[2569,[],"IconMark"]
+6:X
+6:C
+7:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap pt-12","children":[["$","h1",null,{"className":"max-w-3xl text-[clamp(2.250rem,5vw,4rem)] leading-[1.06]","children":["Gəncədə"," satılan və kirayə verilən əmlak"]}],["$","div",null,{"className":"mt-8 flex flex-wrap gap-2.5","children":[["$","$Ld",null,{"href":"/elanlar?seher=gence","className":"btn btn-blue","children":"Xəritədə bax"}],[["$","$Ld","house",{"href":"/elanlar?seher=gence&emlak=house","className":"chip","children":"Həyət evi"}],["$","$Ld","apartment",{"href":"/elanlar?seher=gence&emlak=apartment","className":"chip","children":"Mənzil"}],["$","$Ld","land",{"href":"/elanlar?seher=gence&emlak=land","className":"chip","children":"Torpaq"}],["$","$Ld","commercial",{"href":"/elanlar?seher=gence&emlak=commercial","className":"chip","children":"Obyekt"}],["$","$Ld","office",{"href":"/elanlar?seher=gence&emlak=office","className":"chip","children":"Ofis"}]]]}],["$","div",null,{"className":"mt-12 rounded-[28px] bg-mist p-8","children":[["$","p",null,{"className":"text-xl font-semibold","children":["Gəncədə"," hələ elan yoxdur"]}],["$","p",null,{"className":"mt-1 text-muted","children":"İlk elanı siz yerləşdirə bilərsiniz."}],["$","$Ld",null,{"href":"/elan-yerlesdir","className":"btn btn-blue mt-5","children":"Elan yerləşdir"}]]}],false]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$7"}}]]
+8:[["children",{"s":{"n":"city","t":"d","k":"gence","s":[]},"h":131168,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"emlak","h":262208,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":262160,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Gəncədə satılan və kirayə evlər | Ordubad Əmlak"}],["$","meta","1",{"name":"description","content":"Gəncədə həyət evi, mənzil, torpaq və obyekt elanları. Qiymətlərə və yerə xəritədə baxın."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","link","3",{"rel":"canonical","href":"https://sadiqsadiqli.github.io/ordubad-emlak/emlak/gence/"}],["$","meta","4",{"property":"og:title","content":"Gəncədə satılan və kirayə evlər | Ordubad Əmlak"}],["$","meta","5",{"property":"og:description","content":"Gəncədə həyət evi, mənzil, torpaq və obyekt elanları. Qiymətlərə və yerə xəritədə baxın."}],["$","meta","6",{"property":"og:site_name","content":"Ordubad Əmlak"}],["$","meta","7",{"property":"og:locale","content":"az_AZ"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Gəncədə satılan və kirayə evlər | Ordubad Əmlak"}],["$","meta","11",{"name":"twitter:description","content":"Gəncədə həyət evi, mənzil, torpaq və obyekt elanları. Qiymətlərə və yerə xəritədə baxın."}],["$","link","12",{"rel":"icon","href":"/ordubad-emlak/icon.svg?c3691bdf33de307e","type":"image/svg+xml","sizes":"any"}],["$","$L16","13",{}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$7"}},"u":"$@18","b":"FZF11ke0TYs9NKCr3GL_s"}
+10:null
+18:true
+7:300
+7:C
+9:"$undefined"
+5:"$undefined"
+17:"$undefined"
+11:"$undefined"

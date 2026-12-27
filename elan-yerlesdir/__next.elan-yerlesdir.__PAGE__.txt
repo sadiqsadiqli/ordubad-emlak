@@ -1,0 +1,27 @@
+2:"$Sreact.fragment"
+3:I[1133,[],""]
+4:I[4297,[],""]
+9:"static/chunks/568-aceb081e0d867e50.js"
+a:"static/chunks/298-ff7fef9e9b50eadf.js"
+b:"static/chunks/app/elan-yerlesdir/page-a5d7366d194ee3de.js"
+c:I[2136,["568","$9","298","$a","703","$b"],"ListingForm"]
+d:I[1872,[],"OutletBoundary"]
+e:"$Sreact.suspense"
+11:"ViewportBoundary"
+12:I[1872,[],"$11"]
+13:"MetadataBoundary"
+14:I[1872,[],"$13"]
+15:I[2569,[],"IconMark"]
+6:X
+6:C
+7:X
+8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap pt-10","children":["$","$Lc",null,{}]}],null,["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":"$@10","v":null,"s":"$7"}}]]
+1:[["children",{"s":"elan-yerlesdir","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L12",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}]]}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Elan yerləşdir | Ordubad Əmlak"}],["$","meta","1",{"name":"description","content":"Evinizi, mənzilinizi və ya torpağınızı satın, kirayə verin. Şəkilləri əlavə edin, yeri xəritədə işarələyin."}],["$","meta","2",{"name":"robots","content":"noindex"}],["$","meta","3",{"property":"og:title","content":"Elan yerləşdir | Ordubad Əmlak"}],["$","meta","4",{"property":"og:description","content":"Evinizi, mənzilinizi və ya torpağınızı satın, kirayə verin. Şəkilləri əlavə edin, yeri xəritədə işarələyin."}],["$","meta","5",{"property":"og:site_name","content":"Ordubad Əmlak"}],["$","meta","6",{"property":"og:locale","content":"az_AZ"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Elan yerləşdir | Ordubad Əmlak"}],["$","meta","10",{"name":"twitter:description","content":"Evinizi, mənzilinizi və ya torpağınızı satın, kirayə verin. Şəkilləri əlavə edin, yeri xəritədə işarələyin."}],["$","link","11",{"rel":"icon","href":"/ordubad-emlak/icon.svg?c3691bdf33de307e","type":"image/svg+xml","sizes":"any"}],["$","$L15","12",{}]]}]}],null]}],null]}],"p":"$@16","v":null,"s":"$7"}},"u":"$@17","b":"FZF11ke0TYs9NKCr3GL_s"}
+f:null
+17:true
+7:300
+7:C
+5:"$undefined"
+16:"$undefined"
+10:"$undefined"

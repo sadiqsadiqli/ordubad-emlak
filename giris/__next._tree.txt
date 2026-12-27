@@ -1,0 +1,4 @@
+:HL["/ordubad-emlak/_next/static/css/232e285edeeadf6d.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"giris","h":64,"c":"$Q2"}]]
+0:{"b":"FZF11ke0TYs9NKCr3GL_s","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
