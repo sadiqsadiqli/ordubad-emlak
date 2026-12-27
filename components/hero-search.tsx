@@ -26,7 +26,7 @@ export function HeroSearch({ pins }: { pins: Pin[] }) {
   return (
     <>
       <form onSubmit={e => { e.preventDefault(); router.push(listingsHref({ deal, kind: kind || undefined, city })) }}
-        className="relative z-10 mx-auto mt-9 grid max-w-3xl gap-1.5 rounded-[32px] bg-white p-2 shadow-[0_2px_20px_rgb(28_43_51/.14)] sm:grid-cols-[auto_1fr_1fr_auto] sm:rounded-full">
+        className="relative z-10 mx-auto mt-9 grid max-w-3xl gap-1.5 rounded-[32px] bg-white p-2 shadow-[0_2px_20px_rgb(28_43_51/.14)] md:grid-cols-[auto_1fr_1fr_auto] md:rounded-full">
         <fieldset className="grid grid-cols-2 rounded-full bg-mist p-1">
           <legend className="sr-only">Elan növü</legend>
           {([['sale', 'Almaq'], ['rent', 'Kirayə']] as const).map(([v, t]) => (
