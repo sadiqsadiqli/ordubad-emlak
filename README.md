@@ -2,8 +2,6 @@
 
 **Canlı demo:** https://sadiqsadiqli.github.io/ordubad-emlak/
 
-![Əsas səhifə](docs/ekran.png)
-
 Xəritədə axtarışı olan əmlak elanları portalı. Next.js (App Router), Tailwind CSS, Supabase (PostgreSQL + PostGIS), Leaflet, Cloudflare R2.
 
 ## Kompüterdə açmaq
